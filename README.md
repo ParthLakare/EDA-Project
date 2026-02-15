@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Exploratory Data Analysis (EDA) Project
 
 ## 📌 Project Description
@@ -22,3 +23,6 @@ statistics and visualizations.
 3. Run the command:
    ```bash
    python eda_analysis.py
+=======
+# EDA-Project
+>>>>>>> 6a7cee1fe6897ff078832933c37f7a501198b0b0
